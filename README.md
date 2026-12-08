@@ -7,18 +7,18 @@ Entry for the make.fun bounty **One Packet, One Genius Upgrade**
 
 `main.py` (stdlib only) writes a single vivid sentence — at most 180
 characters — to `/output/entry.txt`, naming the one real upgrade that
-turns a packet of instant noodles into a restaurant-grade bowl.
+turns a packet of instant noodles into a trattoria-grade bowl.
 
 The upgrade: **pangrattato** — breadcrumbs fried golden in garlic oil
 until they shatter, scattered over the noodles. A home cook can make it
 tonight from panko (or stale bread), garlic and oil in five minutes in
 one pan; the golden crunch, toasted-garlic aroma and salty broth give
-the bowl the texture contrast and perfume that separate a restaurant
+the bowl the texture contrast and perfume that separate a trattoria
 bowl from a flat packet — past the obvious egg, cheese or chili oil.
 
-## Entry text (177 characters)
+## Entry text (178 characters)
 
-> Pangrattato — breadcrumbs fried golden in garlic oil until they shatter — turns a salty packet into a bowl that crunches, smells of toasted garlic, and eats like a restaurant's.
+> Pangrattato — breadcrumbs fried golden in garlic oil until they shatter — turns a salty packet into a bowl that crunches, smells of toasted garlic, and tastes like a trattoria's.
 
 ## Run
 
