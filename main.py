@@ -10,7 +10,7 @@ import os
 ENTRY = (
     "Pangrattato \u2014 breadcrumbs fried golden in garlic oil until they "
     "shatter \u2014 turns a salty packet into a bowl that crunches, smells "
-    "of toasted garlic, and eats like a restaurant's."
+    "of toasted garlic, and tastes like a trattoria's."
 )
 
 
